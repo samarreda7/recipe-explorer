@@ -1,0 +1,40 @@
+@media (min-width: 576px) {
+  .fs-carousel-button {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .square-profile {
+    width: 50px;
+    height: 50px;
+  }
+  .fs-warning-head {
+    font-size: 19px;
+  }
+  .fs-warning-content {
+    font-size: 17px;
+  }
+}
+
+@media (min-width: 992px) {
+  .fs-small {
+    font-size: 0.9rem;
+  }
+  .section-height {
+    height: 75vh;
+  }
+  .small-circle {
+    width: 20px;
+    height: 20px;
+  }
+  .fs-carousel-button {
+    font-size: 17px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .section-height {
+    height: 90vh;
+  }
+}
